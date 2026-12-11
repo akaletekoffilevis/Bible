@@ -1,13 +1,13 @@
 # Bibeli — Feuille de route fonctionnalités
 
-Site : https://bibeli.vercel.app — PWA Blazor WebAssembly .NET 10 (MudBlazor 9).
+Site : https://bibeli.vercel.app — PWA Blazor WebAssembly .NET 9 (MudBlazor 9).
 
 ## ✅ Implémenté (v2.5)
 
 - **Crash au chargement corrigé** : service worker avec `skipWaiting` + `clients.claim`, cache-on-read, auto-récupération (bouton « Réessayer » qui vide le cache), loader honnête (20 s max).
 - **Optimisation max** : `Cache-Control: immutable` sur `_framework/*`, pré-chargement limité, verset du jour pré-calculé (`verset-du-jour.json`), quiz plafonné, format compact des données.
 - **SEO max** : Open Graph, Twitter cards, JSON-LD (WebSite + SearchAction, WebApplication), sitemap (77 URLs), robots.txt, manifest PWA, canonical, theme-color, hreflang.
-- **Migration .NET 10** + MudBlazor 9.5.
+- **Migration .NET 9** + MudBlazor 9.5.
 - **Redesign UI/UX** : nouvelle palette indigo/or, typographie Crimson Pro pour les versets, mobile bottom-nav, accessibilité (focus-visible, 44 px min), `prefers-reduced-motion`.
 - **Responsive mobile max** : bottom navigation, drawer plein écran, touch targets, safe-area.
 - **Mémorisation (flashcards)** SM-2 + révision + suppression.
