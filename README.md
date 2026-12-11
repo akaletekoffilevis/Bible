@@ -57,7 +57,7 @@ Application **Progressive Web App (PWA)** pour lire la Bible Louis Segond en lig
 
 ### v2.5 (novembre 2026)
 - **Crash au chargement corrigé** — service worker `skipWaiting`/`clients.claim`, cache-on-read, auto-récupération, loader honnête.
-- **Migration .NET 10** + MudBlazor 9.5.
+- **Migration .NET 9** + MudBlazor 9.5.
 - **Optimisation max** — `Cache-Control: immutable`, verset du jour pré-calculé, quiz plafonné.
 - **SEO max** — Open Graph, Twitter cards, JSON-LD, sitemap 77 URLs.
 - **Redesign UI/UX** — palette indigo/or, Crimson Pro, bottom-nav mobile, accessibilité.
